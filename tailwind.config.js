@@ -1,0 +1,30 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ["./*.html"],
+  theme: {
+    extend: {
+      colors: {
+        // Identidade visual do FinLeve
+        leve: {
+          50: "#ecfdf5",
+          100: "#d1fae5",
+          200: "#a7f3d0",
+          400: "#34d399",
+          500: "#10b981",
+          600: "#059669",
+          700: "#047857",
+          900: "#064e3b",
+        },
+        tinta: "#0f172a",
+        alerta: "#ef4444",
+      },
+      fontFamily: {
+        sans: ["Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"],
+      },
+      borderRadius: {
+        card: "1.25rem",
+      },
+    },
+  },
+  plugins: [],
+};
