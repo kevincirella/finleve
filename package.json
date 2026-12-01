@@ -1,0 +1,12 @@
+{
+  "name": "finleve",
+  "version": "1.0.0",
+  "description": "FinLeve - dashboard do projeto Fintech FIAP (HTML, CSS e Tailwind CSS)",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/style.css"
+  },
+  "author": "Kevin",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
